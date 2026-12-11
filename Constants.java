@@ -3,17 +3,21 @@ import java.awt.event.KeyEvent;
 /**
  *	Display constants used in the Wordle game
  *
- *	@author		Anay Goyal
- *	@version	1.0
+ *	@author		Anay
+ *	@version	1.0s
  *
  *	This file is complete.
  */
 public class Constants
 {
+	// Screen width
 	public static final int SCREEN_WIDTH = 700;
+	// Screen height
 	public static final int SCREEN_HEIGHT = 750;
+	// Frame delay
 	public static final int DRAW_DELAY = 20;
-	
+
+	// Keyboard labels
 	public static final String [] KEYBOARD = 
 	{ 
 		"Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", 
@@ -22,6 +26,7 @@ public class Constants
 							"RESET"
 	};
 	
+	// Keyboard keys
 	public static final int [] KEYS = 
 	{ 
 		KeyEvent.VK_Q, KeyEvent.VK_W, KeyEvent.VK_E, KeyEvent.VK_R, KeyEvent.VK_T, KeyEvent.VK_Y, KeyEvent.VK_U, KeyEvent.VK_I, KeyEvent.VK_O, KeyEvent.VK_P, 
@@ -29,6 +34,7 @@ public class Constants
 		KeyEvent.VK_ENTER, KeyEvent.VK_Z, KeyEvent.VK_X, KeyEvent.VK_C, KeyEvent.VK_V, KeyEvent.VK_B, KeyEvent.VK_N, KeyEvent.VK_M, KeyEvent.VK_BACK_SPACE,
 	};
 	
+	// Key placements
 	public static final int [][] KEYPLACEMENT = 
 	{ 
 		{125, 234}, {174, 234}, {223, 234}, {272, 234}, {321, 234}, {370, 234}, {419, 234}, {468, 234}, {517, 234}, {566, 234},
