@@ -55,6 +55,4 @@ java Wordle
 - `Constants.class` is a compiled output file and can be regenerated with `javac`.
 
 ## Credits
-
-- Inspired by Wordle, originally created by Josh Wardle.
 - Developed by Anay Goyal.
